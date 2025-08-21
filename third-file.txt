@@ -1,1 +1,4 @@
 Third File
+
+
+New line is added in third-file.txt under feature1 branch
